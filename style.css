@@ -1,0 +1,199 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Spartan", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #e6f2f4, #ffffff);
+  font-size: 15px;
+  color: hsl(180, 14%, 20%);
+}
+/* Dark */
+body.dark-theme {
+  background:hsl(227, 75%, 14%);
+  color: #eee;
+}
+/* HEADER */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 20px;
+  margin: 30px auto;
+  max-width: 1100px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+/* TOP ROW */
+.top-row {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+}
+.pills {
+  display: flex;
+  gap: 10px;
+}
+.pill-all,.pill-active,.pill-inactive {
+  background: #fff;
+  border: 1px solid hsl(210, 16%, 85%);
+  color: hsl(210, 15%, 25%);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pill-all:hover {
+  background: hsl(0, 75%, 50%);
+  color: #fff;
+  border: none;
+}
+.pill-active:hover {
+  background: hsl(0, 75%, 50%);
+  color: #fff;
+  border: none;
+}
+.pill-inactive:hover {
+  background: hsl(0, 75%, 50%);
+  color: #fff;
+  border: none;
+}
+
+/* GRID */
+.grid-wrapper {
+  max-width: 1100px;
+  margin: 20px auto 50px;
+  margin-left: 250px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 320px;
+  display: flex;
+  gap: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+  /* transition: transform 0.2s; */
+}
+body.dark-theme .item {
+  background-color: hsl(225, 23%, 24%); /* Ye tumhare blue shade jaisa hai */
+  color: white;
+}
+body.dark-theme .item .title {
+  color: white; /* specifically title white */
+}
+.item:hover {
+  transform: translateY(-4px);
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+}
+
+
+.details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.details .title {
+  font-size: 16px;
+  font-weight: 700;
+  color: hsl(210, 25%, 20%);
+}
+
+.details .description {
+  font-size: 13px;
+  color: hsl(210, 10%, 45%);
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.remove {
+  background: #fff;
+  border: 1px solid hsl(0, 80%, 50%);
+  color: hsl(0, 80%, 45%);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.remove:hover {
+  background: hsl(0, 80%, 50%);
+  color: #fff;
+}
+
+/* SWITCH */
+.switch {
+  width: 36px;
+  height: 18px;
+  border-radius: 20px;
+  background: hsl(0, 0%, 80%);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.switch.on {
+  background: hsl(0, 75%, 50%);
+}
+
+.switch .indicator {
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: left 0.3s;
+}
+
+.switch.on .indicator {
+  left: 20px;
+}
+
+
+@media (max-width: 375px) {
+  .grid {
+    justify-content: center;
+     margin-left: -250px;
+  }
+  .top-row{
+    margin-left:50px;
+  }
+  .item {
+    width:80%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
