@@ -4,8 +4,8 @@
 
 ### Links
 
-- Solution URL: [Github](https://github.com/vinay-parit/JavaScript-Projects-Mini/tree/main/ip-address-tracker-master)
-- Live Site URL: [Vercel Link](https://ip-address-tracker-theta-three.vercel.app/)
+- Solution URL: [Github](https://github.com/vinay-begar/Browser-extension-manager)
+- Live Site URL: [Vercel Link](https://browser-extension-manager-e3bz.vercel.app/)
 
 ### ScreenShot
 
